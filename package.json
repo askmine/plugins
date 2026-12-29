@@ -1,0 +1,32 @@
+{
+  "name": "opencode-askmine",
+  "version": "1.0.0",
+  "description": "Put the work of this session on a link. Questions from others arrive by themselves, and what you pass on is drafted from what the session knows.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./tui": "./tui.tsx",
+    "./rpc": "./rpc.ts"
+  },
+  "files": [
+    "*.ts",
+    "*.tsx",
+    "skills"
+  ],
+  "author": "askmine <hello@askmine.dev> (https://askmine.dev)",
+  "homepage": "https://askmine.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/askmine/plugins.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "opencode-plugin",
+    "handover",
+    "review",
+    "second-opinion",
+    "collaboration",
+    "sharing",
+    "questions"
+  ]
+}
