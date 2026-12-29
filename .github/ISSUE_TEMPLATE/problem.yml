@@ -1,0 +1,26 @@
+name: Something doesn't work
+description: Tell us what you did and what happened.
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Please leave out the address of your link, names and keys. A hole in the security goes to hello@askmine.dev.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Claude, Claude Code, ChatGPT, Codex, OpenCode, Copilot CLI, Gemini CLI, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+      placeholder: I said "Put this work on a link", and then ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the plugin
+      placeholder: 1.0.0

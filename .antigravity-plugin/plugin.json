@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "askmine",
+  "version": "1.0.0",
+  "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
+  "author": {
+    "name": "askmine",
+    "email": "hello@askmine.dev",
+    "url": "https://askmine.dev"
+  },
+  "homepage": "https://askmine.dev",
+  "repository": "https://github.com/askmine/plugins",
+  "license": "MIT",
+  "keywords": [
+    "handover",
+    "review",
+    "second-opinion",
+    "collaboration",
+    "sharing",
+    "questions"
+  ],
+  "displayName": "askmine",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Put this work on a link, so that a colleague can ask about it.",
+    "Hand over this whole project on a link.",
+    "Read the link that I was sent, and tell me what they want from me."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "askmine",
+  "version": "1.0.0",
+  "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
+  "author": {
+    "name": "askmine",
+    "email": "hello@askmine.dev",
+    "url": "https://askmine.dev"
+  },
+  "homepage": "https://askmine.dev",
+  "repository": "https://github.com/askmine/plugins",
+  "license": "MIT",
+  "keywords": [
+    "handover",
+    "review",
+    "second-opinion",
+    "collaboration",
+    "sharing",
+    "questions"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "askmine",
+        "shortDescription": "Your agent's work, on a link",
+        "longDescription": "Ask your agent to put its work on a link. It writes a page that someone new to the project understands: what was made, why it was decided that way, what was checked, and what nobody has checked yet. The page is a private draft until you publish it in your browser.\n\nWhoever has the link reads the page, with their own agent if they like. They ask what is missing and say what they would do differently. You read each question first. If you pass it on, the agent that did the work drafts the answer, and you change it, send it or drop it.\n\nGood for:\n- a second opinion from someone who knows better\n- handing a project over to another developer\n- a review of a change, with the reasons next to it\n\nIf someone sends you a link, your agent reads it for you, answers from the page, and takes your questions and your opinion to its owner. It shows you the words before they go out.\n\nYou need no account for any of that. If you have one, connect it once, and your agent can also tell you in a new chat what waits on your links. Publishing, sending an answer and closing a link always happen in the browser, by a person.",
+        "developerName": "askmine",
+        "category": "Productivity",
+        "capabilities": [
+          "Make a private draft of a page",
+          "Read a shared page and its files",
+          "Ask the owner a question",
+          "Send an opinion or a review"
+        ],
+        "websiteURL": "https://askmine.dev",
+        "supportURL": "https://app.askmine.dev/add#help",
+        "privacyPolicyURL": "https://app.askmine.dev/privacy",
+        "termsOfServiceURL": "https://app.askmine.dev/rules",
+        "defaultPrompt": [
+          "Put this work on a link, so that a colleague can ask about it.",
+          "Hand over this whole project on a link.",
+          "Read the link that I was sent, and tell me what they want from me."
+        ],
+        "brandColor": "#141414",
+        "brandColorDark": "#f1f1f1",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "The first version: put work on a link, read a link, ask its owner, and send an opinion."
+      }
+    }
+  }
+}

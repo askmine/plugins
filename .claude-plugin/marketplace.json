@@ -1,0 +1,27 @@
+{
+  "name": "askmine",
+  "owner": {
+    "name": "askmine",
+    "email": "hello@askmine.dev"
+  },
+  "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
+  "plugins": [
+    {
+      "name": "askmine",
+      "source": "./",
+      "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
+      "category": "productivity"
+    },
+    {
+      "name": "askmine-live",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/askmine/plugins.git",
+        "path": "askmine-live",
+        "ref": "live"
+      },
+      "description": "For Claude Code and Codex: pass a question on with a button on your page, and a copy of your session drafts the answer in the background.",
+      "category": "productivity"
+    }
+  ]
+}

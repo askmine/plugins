@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A question about your link or your account
+    url: https://app.askmine.dev/add#help
+    about: Look here, or write to hello@askmine.dev. An issue is public.

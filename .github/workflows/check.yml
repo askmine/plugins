@@ -1,0 +1,27 @@
+# Every change, and once a week: are the files right, and does the connector answer?
+name: Check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * 1'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: The files are valid, by Claude's own check
+        run: npx --yes @anthropic-ai/claude-code@2.1.358 plugin validate . --profile directory --strict
+      - name: All files name the same version
+        run: test "$(jq -r '.version // empty' plugin.json .claude-plugin/plugin.json gemini-extension.json .antigravity-plugin/plugin.json | sort -u | wc -l)" = 1
+      - name: The connector answers
+        run: |
+          curl -sS --fail-with-body --retry 3 https://app.askmine.dev/mcp \
+            -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -q '"read_link"'
