@@ -1,0 +1,75 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__askmine__create_draft$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"$PLUGIN_ROOT/hooks/told.json\"",
+            "commandWindows": "exit 0"
+          },
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/hooks/line.sh\"",
+            "commandWindows": "exit 0",
+            "async": true,
+            "timeout": 2592000
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__askmine__(ask_question|send_opinion)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"$PLUGIN_ROOT/hooks/told-visitor.json\"",
+            "commandWindows": "exit 0"
+          },
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/hooks/line.sh\"",
+            "commandWindows": "exit 0",
+            "async": true,
+            "timeout": 2592000
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__askmine__set_steps$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/hooks/steps.sh\"",
+            "commandWindows": "exit 0"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/hooks/steps.sh\"",
+            "commandWindows": "exit 0"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "^resume$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/hooks/line.sh\"",
+            "commandWindows": "exit 0",
+            "async": true,
+            "timeout": 2592000
+          }
+        ]
+      }
+    ]
+  }
+}

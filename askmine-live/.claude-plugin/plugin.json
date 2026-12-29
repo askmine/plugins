@@ -1,0 +1,25 @@
+{
+  "name": "askmine-live",
+  "version": "1.0.0",
+  "description": "For Claude Code and Codex: pass a question on with a button on your page, and a copy of your session drafts the answer in the background.",
+  "author": {
+    "name": "askmine",
+    "email": "hello@askmine.dev",
+    "url": "https://askmine.dev"
+  },
+  "homepage": "https://askmine.dev",
+  "repository": "https://github.com/askmine/plugins",
+  "license": "MIT",
+  "keywords": [
+    "handover",
+    "review",
+    "second-opinion",
+    "collaboration",
+    "sharing",
+    "questions"
+  ],
+  "icon": "./assets/icon.png",
+  "dependencies": [
+    "askmine"
+  ]
+}

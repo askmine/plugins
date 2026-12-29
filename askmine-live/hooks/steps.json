@@ -1,0 +1,1 @@
+{"hookSpecificOutput":{"hookEventName":"UserPromptSubmit","additionalContext":"Your user's page shows a list of steps, which others follow. This is what you sent last:\n\nLIST\n\nIf this turn begins or ends one of them, send the whole list again with set_steps. Call a step done only when you have checked it. If nothing changes, leave the list alone, and don't mention it."}}

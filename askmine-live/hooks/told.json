@@ -1,0 +1,1 @@
+{"hookSpecificOutput":{"hookEventName":"PostToolUse","additionalContext":"The askmine plugin in this session watches this page from now on. When your user passes a question on, it writes the draft in the background, from what this session knows, and puts it on their page. So don't wait for anything, and call get_passed_on only if your user asks you to."}}
