@@ -1,6 +1,6 @@
 {
   "name": "askmine-live",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "For Claude Code and Codex: pass a question on with a button on your page, and a copy of your session drafts the answer in the background.",
   "author": {
     "name": "askmine",
@@ -18,7 +18,7 @@
     "sharing",
     "questions"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "dependencies": [
     "askmine"
   ]
