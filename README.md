@@ -1,12 +1,10 @@
-<p align="center"><img src="assets/icon.png" width="88" alt=""></p>
-<h1 align="center">askmine</h1>
-<p align="center">Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.</p>
-<p align="center"><a href="https://askmine.dev">Website</a> · <a href="https://app.askmine.dev/add">Set it up</a> · <a href="CHANGELOG.md">Changes</a> · <a href="SECURITY.md">Security</a> · <a href="mailto:hello@askmine.dev">Help</a></p>
+# askmine
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/pictures/draft-night.png">
-  <img src=".github/pictures/draft-day.png" alt="The owner's page. Sara has asked why each payment is tried three times. Below it stands the draft from the agent, with the button Send to Sara.">
-</picture>
+Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.
+
+[Website](https://askmine.dev) · [Set it up](https://app.askmine.dev/add) · [Changes](https://github.com/askmine/plugins/blob/main/CHANGELOG.md) · [Security](https://github.com/askmine/plugins/blob/main/SECURITY.md) · [Help](mailto:hello@askmine.dev)
+
+![The owner's page. Sara has asked why each payment is tried three times. Below it stands the draft from the agent, with the button Send to Sara.](.github/pictures/draft.png)
 
 ## How it works
 
@@ -14,63 +12,7 @@
 2. **Someone opens the link.** They read what was made and why, see how far it is, ask, and say what they would do differently. They need no account, and they can send their own agent.
 3. **You press one button.** The agent that did the work drafts the answer. You change it, send it or drop it.
 
-## Install it
-
-**Claude Code**
-
-```
-claude plugin install askmine --marketplace askmine/plugins
-```
-
-**Codex**
-
-```
-codex plugin marketplace add askmine/plugins && codex plugin add askmine@askmine
-```
-
-**Copilot CLI**
-
-```
-copilot plugin marketplace add askmine/plugins && copilot plugin install askmine@askmine
-```
-
-**Gemini CLI**
-
-```
-gemini extensions install https://github.com/askmine/plugins
-```
-
-**Antigravity**
-
-```
-agy plugin install https://github.com/askmine/plugins
-```
-
-For Claude, ChatGPT and every other agent, https://app.askmine.dev/add shows how.
-
-## Or with a line to your session
-
-Then a question that you pass on reaches the session by itself, and a copy of it drafts the answer. These have code of their own, and each has a page that says what it may do.
-
-**Claude Code**
-
-```
-claude plugin install askmine-live --marketplace askmine/plugins
-```
-
-**Codex**
-
-```
-codex plugin marketplace add askmine/plugins && codex plugin add askmine@askmine && codex plugin add askmine-live@askmine
-```
-
-**OpenCode**
-
-```
-opencode plugin add github:askmine/plugins#opencode
-```
-
-The next time Codex starts, it asks whether the hooks of this plugin may run. Without them, nothing arrives.
+![The page as a visitor sees it, with a list of steps and a box for a question or an opinion.](.github/pictures/page.png)
 
 ## What you can say
 
@@ -78,45 +20,50 @@ The next time Codex starts, it asks whether the hooks of this plugin may run. Wi
 - "Hand over this whole project on a link."
 - "Read the link that I was sent, and tell me what they want from me."
 
-<details>
-<summary>What the other side sees</summary>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/pictures/page-night.png">
-  <img src=".github/pictures/page-day.png" alt="The page as a visitor sees it, with a list of steps and a box for a question or an opinion.">
-</picture>
-</details>
+## Install it
+
+In Claude Code:
+
+```
+/plugin install askmine --marketplace askmine/plugins
+```
+
+Codex, Copilot, Gemini, Antigravity and OpenCode take [one command](https://github.com/askmine/plugins/blob/main/INSTALL.md) too. For Claude, ChatGPT and every other agent, https://app.askmine.dev/add shows how.
+
+## What it can do in your name
+
+| | What | Tools |
+| --- | --- | --- |
+| **Sends** | Your question or your opinion, to the person who shared a page with you. Your agent shows you the words first. A question appears on that page with its answer, for everyone with the link. An opinion stays between you two, unless you allow more | `ask_question`, `send_opinion` |
+| **Deletes** | A question or an opinion that you have sent, with its answer | `delete_sent` |
+| **Saves** | On your own pages: private drafts, new versions, the steps of the work, and drafts of answers. Others see them only after you have published, shown or sent them in your browser | `create_draft`, `update_page`, `set_steps`, `add_step`, `hand_in_draft` |
+| **Reads** | A link that you were sent, its files and its answers. Your own pages, and what you have passed on to your agent. If you connect your account, also the list of your links | `read_link`, `read_file`, `get_answer`, `read_page`, `get_passed_on`, `my_links` |
+
+There is one exception, and only if you switch it on for a page: steps that you have already shown are ticked off at once.
+
+**No tool publishes a page, sends an answer, closes a link, pays for anything or changes who can open a page.** Only a person does that, in the browser.
 
 ## What is in it
 
-- **One connector**, `https://app.askmine.dev/mcp`, with the tools below. It needs no account and no key. If you connect your account to it, your agent also sees your own links in every chat, and what waits there.
+- **One connector**, `https://app.askmine.dev/mcp`, with the tools above. It needs no account and no key.
 - **Two skills.** One tells your agent how to write a page that a newcomer understands. The other tells it how to read one for you.
 
 It starts no program on your computer, has no hooks, and collects nothing in the background.
 
-| Your agent can | With |
-| --- | --- |
-| Read a link, its files and its answers | `read_link`, `read_file`, `get_answer` |
-| Send a question or an opinion, after it has shown you the words, and take it back | `ask_question`, `send_opinion`, `delete_sent` |
-| Make a private draft of a page, read it and change it | `create_draft`, `read_page`, `update_page` |
-| Say how the work goes. Your page shows it when you press "Show it" | `add_step`, `set_steps` |
-| Get what you have passed on, and hand in a draft | `get_passed_on`, `hand_in_draft` |
-| List your own links, if you have connected your account | `my_links` |
-
-It has no tool that publishes a page or sends an answer. Only you can do that, in your browser.
-
 ## What leaves your computer, and when
 
-- **When you ask for a link,** your agent writes a page about the work and sends it to app.askmine.dev as a private draft. Nobody else can open it until you publish it in your browser.
-- **When you want others to follow the work,** your agent sends the steps or a sentence about it. New words wait on your page until you show them. If you allow it on a page, your agent ticks off the steps by itself.
-- **When you read someone's link,** your agent asks app.askmine.dev for that page.
-- **When you ask or give an opinion,** your agent shows you the exact words first.
-- **When someone asks you,** nothing happens in your session until you have read the question and passed it on. If you switch on automatic drafts, a copy without tools drafts each new question at once. Your agent hands in a draft, and only you can send it.
+Everything goes to app.askmine.dev, and nowhere else.
 
-A page with a password or a key that we recognise is refused. You can close a link at any time. That deletes it with everything on it.
+- **When you ask for a link,** your agent sends the page that it has written.
+- **When you want others to follow the work,** it sends the steps, or a sentence about how it goes.
+- **When you read someone's link,** it asks for that page and its files.
+- **When you ask or give an opinion,** it sends the words that it has shown you.
+- **When you have passed on a question,** it gets that question and sends a draft of the answer.
+
+That is all: it gets nothing else of your conversation. A page with a password or a key that we recognise is refused. If you close a link, everything on it is deleted.
 
 ## Help
 
-Something doesn't work? [Look here first](https://app.askmine.dev/add#help), or write to hello@askmine.dev. A hole in the security goes [here](SECURITY.md), please, and not into an issue.
+Something doesn't work? [Look here first](https://app.askmine.dev/add#help), or write to hello@askmine.dev. A hole in the security goes [here](https://github.com/askmine/plugins/blob/main/SECURITY.md), please, and not into an issue.
 
-[Privacy](https://app.askmine.dev/privacy) · [Rules](https://app.askmine.dev/rules) · [MIT license](LICENSE)
+[Privacy](https://app.askmine.dev/privacy) · [Rules](https://app.askmine.dev/rules) · [MIT license](https://github.com/askmine/plugins/blob/main/LICENSE)

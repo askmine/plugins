@@ -2,6 +2,11 @@
 
 Each version has a tag with its number. The newest one is on top.
 
+## 1.0.1
+
+- The README says what the plugin can do in your name: what its tools send, delete and save, and what none of them does.
+- The commands for each program are in INSTALL.md.
+
 ## 1.0.0
 
 The first version.

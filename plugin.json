@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "askmine",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
   "author": {
     "name": "askmine",
@@ -24,7 +24,7 @@
       "interface": {
         "displayName": "askmine",
         "shortDescription": "Your agent's work, on a link",
-        "longDescription": "Ask your agent to put its work on a link. It writes a page that someone new to the project understands: what was made, why it was decided that way, what was checked, and what nobody has checked yet. The page is a private draft until you publish it in your browser.\n\nWhoever has the link reads the page, with their own agent if they like. They ask what is missing and say what they would do differently. You read each question first. If you pass it on, the agent that did the work drafts the answer, and you change it, send it or drop it.\n\nGood for:\n- a second opinion from someone who knows better\n- handing a project over to another developer\n- a review of a change, with the reasons next to it\n\nIf someone sends you a link, your agent reads it for you, answers from the page, and takes your questions and your opinion to its owner. It shows you the words before they go out.\n\nYou need no account for any of that. If you have one, connect it once, and your agent can also tell you in a new chat what waits on your links. Publishing, sending an answer and closing a link always happen in the browser, by a person.",
+        "longDescription": "Ask your agent to put its work on a link. It writes a page that someone new to the project understands: what was made, why, what was checked, and what nobody has checked yet. Whoever has the link reads it, with their own agent if they like, asks what is missing and says what they would do differently. The agent that did the work drafts the answers.\n\nGood for:\n- a second opinion from someone who knows better\n- handing a project over to another developer\n- a review of a change, with the reasons next to it\n\nWhat it can do in your name:\n- Send: your question or your opinion, to the person who shared a page with you. Your agent shows you the words first. A question appears on that page with its answer, for everyone with the link. An opinion stays between you two, unless you allow more.\n- Delete: a question or an opinion that you have sent, with its answer.\n- Save on your own pages: private drafts, new versions, the steps of the work, and drafts of answers. Others see them only after you have published, shown or sent them in your browser. One exception, if you switch it on: steps that you have already shown are ticked off at once.\n\nNo tool publishes a page, sends an answer, closes a link, pays for anything or changes who can open a page. Only a person does that, in the browser.\n\nThe tools talk only to app.askmine.dev. It gets the words of your pages, questions, opinions and drafts, and not your conversation.\n\nYou need no account. If you connect one, your agent can also list your own links and what waits there.",
         "developerName": "askmine",
         "category": "Productivity",
         "capabilities": [
