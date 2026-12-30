@@ -2,6 +2,10 @@
 
 Each version has a tag with its number. The newest one is on top.
 
+## 1.0.2
+
+- The icon is where Claude's directory looks for it.
+
 ## 1.0.1
 
 - The README says what the plugin can do in your name: what its tools send, delete and save, and what none of them does.

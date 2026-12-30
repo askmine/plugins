@@ -1,6 +1,6 @@
 {
   "name": "askmine",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
   "author": {
     "name": "askmine",
@@ -19,7 +19,7 @@
     "questions"
   ],
   "displayName": "askmine",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://app.askmine.dev/add",
   "supportUrl": "https://app.askmine.dev/add#help",
   "privacyPolicyUrl": "https://app.askmine.dev/privacy",
