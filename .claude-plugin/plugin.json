@@ -1,0 +1,27 @@
+{
+  "name": "askmine",
+  "version": "1.0.4",
+  "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
+  "author": {
+    "name": "askmine",
+    "url": "https://askmine.dev"
+  },
+  "homepage": "https://askmine.dev",
+  "license": "MIT",
+  "keywords": [
+    "handover",
+    "review",
+    "second-opinion",
+    "collaboration",
+    "sharing",
+    "questions"
+  ],
+  "displayName": "askmine",
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": {
+    "askmine": {
+      "type": "http",
+      "url": "https://app.askmine.dev/mcp"
+    }
+  }
+}
