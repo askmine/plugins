@@ -10,10 +10,10 @@ Use plain language and at most 500 words. Start with a title that says what is d
 ## Where to look
 
 - Under the first heading, write only the line "(say what you have checked yourself)", and under the second only the line "(say what is still unclear to you)". Your user answers both in their own words. Don't do it for them.
-- Under "Decisions, and why", begin with the one that most needs a second pair of eyes. Say what else was possible. Give a reason only if it was said in this session. Otherwise write "the reason wasn't recorded".
+- Under "Decisions, and why", begin with the one that most needs a second pair of eyes. Say what else was possible. Give a reason only if it was really said or written down. Otherwise write "the reason wasn't recorded".
 - Under "What could break", begin with the worst. Say who would notice it, and how to undo the change.
 - Under "Tests", name each one that was really run and its result, and say plainly what nobody tested.
 - Under "Where to look", give the address of the change, and the files in the order in which to read them. Say which ones were only moved or generated.
-- If this conversation was summarised along the way, or part of the work happened in another session, say so at the end.
+- If you know part of this work only second-hand, or no longer in detail, say so at the end.
 - Leave out praise, and whatever the code says by itself.
 - Leave out passwords, keys, personal data, customer names, and remarks that aren't about the work.
