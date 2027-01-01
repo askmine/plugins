@@ -2,6 +2,10 @@
 
 Each version has a tag with its number. The newest one is on top.
 
+## 1.0.3
+
+- The README says more exactly how long a link stays, what is kept after it, and what goes along with a question.
+
 ## 1.0.2
 
 - The icon is where Claude's directory looks for it.

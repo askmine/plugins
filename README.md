@@ -34,9 +34,9 @@ Codex, Copilot, Gemini, Antigravity and OpenCode take [one command](https://gith
 
 | | What | Tools |
 | --- | --- | --- |
-| **Sends** | Your question or your opinion, to the person who shared a page with you. Your agent shows you the words first. A question appears on that page with its answer, for everyone with the link. An opinion stays between you two, unless you allow more | `ask_question`, `send_opinion` |
+| **Sends** | Your question or your opinion, to the person who shared a page with you. Your agent shows you the words first. With them goes your name, if you give one. A question appears on that page with its answer, for everyone with the link. An opinion stays between you two, unless you allow more | `ask_question`, `send_opinion` |
 | **Deletes** | A question or an opinion that you have sent, with its answer | `delete_sent` |
-| **Saves** | On your own pages: private drafts, new versions, the steps of the work, and drafts of answers. Others see them only after you have published, shown or sent them in your browser | `create_draft`, `update_page`, `set_steps`, `add_step`, `hand_in_draft` |
+| **Saves** | On your own pages: private drafts, new versions, the steps of the work, and drafts of answers. A new text takes the place of the one before. Others see them only after you have published, shown or sent them in your browser | `create_draft`, `update_page`, `set_steps`, `add_step`, `hand_in_draft` |
 | **Reads** | A link that you were sent, its files and its answers. Your own pages, and what you have passed on to your agent. If you connect your account, also the list of your links | `read_link`, `read_file`, `get_answer`, `read_page`, `get_passed_on`, `my_links` |
 
 There is one exception, and only if you switch it on for a page: steps that you have already shown are ticked off at once.
@@ -45,7 +45,7 @@ There is one exception, and only if you switch it on for a page: steps that you 
 
 ## What is in it
 
-- **One connector**, `https://app.askmine.dev/mcp`, with the tools above. It needs no account and no key.
+- **One connector**, `https://app.askmine.dev/mcp`, with the tools above. It needs no account and no key. Only `my_links` asks you to sign in.
 - **Two skills.** One tells your agent how to write a page that a newcomer understands. The other tells it how to read one for you.
 
 It starts no program on your computer, has no hooks, and collects nothing in the background.
@@ -57,10 +57,12 @@ Everything goes to app.askmine.dev, and nowhere else.
 - **When you ask for a link,** your agent sends the page that it has written.
 - **When you want others to follow the work,** it sends the steps, or a sentence about how it goes.
 - **When you read someone's link,** it asks for that page and its files.
-- **When you ask or give an opinion,** it sends the words that it has shown you.
+- **When you ask or give an opinion,** it sends the words that it has shown you, and your name, if you give one.
 - **When you have passed on a question,** it gets that question and sends a draft of the answer.
 
-That is all: it gets nothing else of your conversation. A page with a password or a key that we recognise is refused. If you close a link, everything on it is deleted.
+That is all: it gets nothing else of your conversation. A page with a password or a key that we recognise is refused.
+
+A link closes when its owner closes it, and after 90 days at the latest. Then everything on it is deleted. With Pro, it can stay open for longer, and its owner can keep a record of it. [What we store, and for how long](https://app.askmine.dev/privacy).
 
 ## Help
 

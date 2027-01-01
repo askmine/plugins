@@ -1,7 +1,7 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "askmine",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Put your agent's work on a link. Others read it, ask about it and send their opinion. The agent that did the work drafts the answers, and you approve every word.",
   "author": {
     "name": "askmine",
