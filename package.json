@@ -1,6 +1,6 @@
 {
   "name": "opencode-askmine",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Put the work of this session on a link. Questions from others arrive by themselves, and what you pass on is drafted from what the session knows.",
   "type": "module",
   "exports": {
