@@ -11,7 +11,9 @@ claude plugin install askmine-live --marketplace askmine/plugins
 **Codex**
 
 ```
-codex plugin marketplace add askmine/plugins && codex plugin add askmine@askmine && codex plugin add askmine-live@askmine
+codex plugin marketplace add askmine/plugins
+codex plugin add askmine@askmine
+codex plugin add askmine-live@askmine
 ```
 
 The next time Codex starts, it asks whether the hooks of this plugin may run. Without them, nothing arrives.
