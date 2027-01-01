@@ -2,6 +2,12 @@
 
 Each version has a tag with its number. The newest one is on top.
 
+## 1.0.4
+
+- Your agent tells you what a page says, and sends it only after your yes. It writes it from the work itself, and never from old chats.
+- When someone asks you to hand over a project, your agent tells you what they want before it writes anything.
+- The commands for Codex and Copilot work in Windows PowerShell too.
+
 ## 1.0.3
 
 - The README says more exactly how long a link stays, what is kept after it, and what goes along with a question.

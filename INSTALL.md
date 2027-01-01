@@ -11,13 +11,15 @@ claude plugin install askmine --marketplace askmine/plugins
 **Codex**
 
 ```
-codex plugin marketplace add askmine/plugins && codex plugin add askmine@askmine
+codex plugin marketplace add askmine/plugins
+codex plugin add askmine@askmine
 ```
 
 **Copilot CLI**
 
 ```
-copilot plugin marketplace add askmine/plugins && copilot plugin install askmine@askmine
+copilot plugin marketplace add askmine/plugins
+copilot plugin install askmine@askmine
 ```
 
 **Gemini CLI**
@@ -45,7 +47,9 @@ claude plugin install askmine-live --marketplace askmine/plugins
 **Codex**
 
 ```
-codex plugin marketplace add askmine/plugins && codex plugin add askmine@askmine && codex plugin add askmine-live@askmine
+codex plugin marketplace add askmine/plugins
+codex plugin add askmine@askmine
+codex plugin add askmine-live@askmine
 ```
 
 **OpenCode**

@@ -8,9 +8,9 @@ Put your agent's work on a link. Others read it, ask about it and send their opi
 
 ## How it works
 
-1. **You say "Put this work on a link".** Your agent writes a page about it. It stays a private draft until you publish it in your browser.
+1. **You say "Put this work on a link".** Your agent writes a page about it, and asks you before it goes anywhere. It stays a private draft until you publish it in your browser.
 2. **Someone opens the link.** They read what was made and why, see how far it is, ask, and say what they would do differently. They need no account, and they can send their own agent.
-3. **You press one button.** The agent that did the work drafts the answer. You change it, send it or drop it.
+3. **You pass a question on to your agent.** It did the work, so it drafts the answer. You change it, send it or drop it.
 
 ![The page as a visitor sees it, with a list of steps and a box for a question or an opinion.](.github/pictures/page.png)
 
@@ -45,7 +45,7 @@ There is one exception, and only if you switch it on for a page: steps that you 
 
 ## What is in it
 
-- **One connector**, `https://app.askmine.dev/mcp`, with the tools above. It needs no account and no key. Only `my_links` asks you to sign in.
+- **One connector**, at app.askmine.dev, with the tools above. It needs no account and no key. Only `my_links` asks you to sign in.
 - **Two skills.** One tells your agent how to write a page that a newcomer understands. The other tells it how to read one for you.
 
 It starts no program on your computer, has no hooks, and collects nothing in the background.
@@ -54,13 +54,13 @@ It starts no program on your computer, has no hooks, and collects nothing in the
 
 Everything goes to app.askmine.dev, and nowhere else.
 
-- **When you ask for a link,** your agent sends the page that it has written.
+- **When you ask for a link,** your agent tells you what the page says, and sends it after your yes.
 - **When you want others to follow the work,** it sends the steps, or a sentence about how it goes.
 - **When you read someone's link,** it asks for that page and its files.
 - **When you ask or give an opinion,** it sends the words that it has shown you, and your name, if you give one.
 - **When you have passed on a question,** it gets that question and sends a draft of the answer.
 
-That is all: it gets nothing else of your conversation. A page with a password or a key that we recognise is refused.
+That is all: it gets nothing else of your conversation, and it doesn't look into old chats. A page with a password or a key that we recognise is refused.
 
 A link closes when its owner closes it, and after 90 days at the latest. Then everything on it is deleted. With Pro, it can stay open for longer, and its owner can keep a record of it. [What we store, and for how long](https://app.askmine.dev/privacy).
 
